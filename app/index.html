@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Black Friday Deal Finder — 32 checked deals</title>
+<meta name="description" content="A Black Friday and Cyber Monday deal finder. 32 deals at Amazon, Best Buy and Walmart, each price checked on 28 Nov 2026 with its source and an honest is-it-really-a-deal verdict.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ffb02e'/%3E%3Ctext x='16' y='23' font-size='20' font-weight='bold' text-anchor='middle' font-family='sans-serif' fill='%231a1206'%3E%25%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <p class="kicker">Black Friday · Cyber Monday · 28 Nov 2026</p>
+    <h1>Black Friday Deal Finder</h1>
+    <p class="tagline">Every price below was checked today against the store or a deals roundup that names the store. Each card shows the sale price, the usual price, the saving, when it was checked, and whether it is really a deal.</p>
+    <div class="search-row">
+      <label class="search-box">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input id="search" type="search" placeholder="Search deals — try “airpods”, “tv” or “lego”" autocomplete="off">
+      </label>
+      <label class="select-box">Store
+        <select id="store-filter"></select>
+      </label>
+      <label class="select-box">Discount
+        <select id="discount-filter"></select>
+      </label>
+      <label class="select-box">Sort
+        <select id="sort-select"></select>
+      </label>
+      <button type="button" id="clear-filters">Clear</button>
+    </div>
+    <div id="category-chips" class="chips" aria-label="Filter by category"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="stats" aria-label="Finder summary">
+    <div><strong id="stat-deals">–</strong><span>deals checked</span></div>
+    <div><strong id="stat-stores">–</strong><span>stores</span></div>
+    <div><strong id="stat-saved">–</strong><span>total savings</span></div>
+    <div><strong id="stat-best">–</strong><span>biggest cut</span></div>
+  </section>
+  <p id="result-line" class="result-line" aria-live="polite"></p>
+  <div id="results"></div>
+</main>
+
+<footer class="wrap">
+  <p id="checked-note"></p>
+  <p>How it works: prices come from the deals roundups named on each card (9to5Toys, Popular Science, Mashable, 2nd Shift, Product Bible), each naming the store. “New low” means the roundup calls it an all-time low; “Strong price” is a steep genuine cut; “Routine sale” is a real but modest cut, or a headline percentage that overstates the saving. Prices change through the weekend — always confirm at checkout.</p>
+  <p>Deal Finder is an independent roundup. Store names belong to their owners; links go to the stores so you can check the price yourself. No prices are fetched from the network while you browse: everything on this page ships with it.</p>
+</footer>
+
+<script type="module" src="./main.js"></script>
+</body>
+</html>
